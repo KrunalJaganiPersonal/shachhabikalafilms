@@ -3038,7 +3038,7 @@ ul {
   content: "";
   left: 0;
   top: -5px;
-  width: 50px;
+  width: 60px;
   height: 2px;
   background-color: #282828;
 }
@@ -6119,6 +6119,7 @@ h6 {
 /* line 79, ../../01 cl html template/187 Shotgear Photography/187 Shotgear Photography Html/sass/_breadcrumb.scss */
 .breadcrumb {
   margin-bottom: 0px !important;
+  margin-top: 5rem !important;
 }
 
 /* line 2, ../../01 cl html template/187 Shotgear Photography/187 Shotgear Photography Html/sass/_footer.scss */
@@ -6634,3 +6635,23 @@ h6 {
 .our_service p{
   font-size: larger;
 }
+.footer-address a {
+  color: #cac7c7;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-address a:hover {
+  color: #ff4800;
+  text-decoration: none;
+}
+
+.navbar-nav{
+  letter-spacing: 0.1rem !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: #002d40 !important; 
+  font-weight: bold !important;
+}
+
