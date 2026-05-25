@@ -6655,3 +6655,42 @@ h6 {
   font-weight: bold !important;
 }
 
+/* Force footer form layout to stay vertical */
+.footer-form {
+    display: flex;
+    flex-direction: column !important;
+    gap: 12px; /* Space between fields */
+    position: relative !important;
+}
+
+/* Form fields styling */
+.footer-form .form-control {
+    background-color: #ffffff !important;
+    border: 1px solid #999 !important;
+    color: #000 !important;
+    border-radius: 8px !important;
+    padding: 10px 12px !important;
+}
+
+/* Placeholder color */
+.footer-form .form-control::placeholder {
+    color: #666 !important;
+}
+
+/* Disable theme override on button */
+.footer-form button {
+    position: static !important;   /* ← FIXES your issue */
+    margin-top: 10px !important;   /* Space above button */
+    width: 100%;
+    background: #ff5a00 !important;
+    border: none !important;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Hover effect */
+.footer-form button:hover {
+    background: #e44f00 !important;
+}

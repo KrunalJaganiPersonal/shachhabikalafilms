@@ -1,61 +1,41 @@
 <!doctype html>
-<html lang="zxx">
+<html lang="en">
 
 <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Shachhabikala Films — wedding photography and cinematic films in Ahmedabad.">
     <title>Shachhabikala Films</title>
     <link rel="icon" href="img/favicon.png">
-    <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
-    <!-- animate CSS -->
-    <link rel="stylesheet" href="css/animate.css">
-    <!-- owl carousel CSS -->
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <!-- font awesome CSS -->
     <link rel="stylesheet" href="css/all.css">
-    <!-- flaticon CSS -->
-    <link rel="stylesheet" href="css/flaticon.css">
     <link rel="stylesheet" href="css/themify-icons.css">
-    <link rel="stylesheet" href="css/swiper.min.css">
-    <!-- font awesome CSS -->
-    <link rel="stylesheet" href="css/magnific-popup.css">
-    <!-- swiper CSS -->
-    <link rel="stylesheet" href="css/slick.css">
-    <!-- style CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 
 <body>
-    <!--::header part start::-->
     <header class="main_menu home_menu menu_fixed">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-12">
                     <nav class="navbar navbar-expand-lg navbar-light">
-                        <a class="navbar-brand" href="index.html"> <img src="img/logo.png" alt="Shachhabikala Films"> </a>
+                        <a class="navbar-brand brand-logo" href="index.html">
+                            <img src="img/logo.svg" alt="Shachhabikala Films" class="site-logo">
+                        </a>
                         <button class="navbar-toggler" type="button" data-toggle="collapse"
                             data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
                             aria-expanded="false" aria-label="Toggle navigation">
                             <span class="menu_icon"><i class="fas fa-bars"></i></span>
                         </button>
-
                         <div class="collapse navbar-collapse main-menu-item" id="navbarSupportedContent">
-                            <ul class="navbar-nav">
-                                <li class="nav-item">
-                                    <a class="nav-link active" href="index.html">Home</a>
-                                </li>
-                        
-                                <li class="nav-item">
-                                    <a class="nav-link" href="about.html">about</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="services.html">services</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#contact">Contact</a>
-                                </li>
+                            <ul class="navbar-nav ml-auto align-items-lg-center">
+                                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#plans">Packages</a></li>
+                                <li class="nav-item nav-cta-wrap"><a class="btn-nav-cta" href="#contact">Book Now</a></li>
                             </ul>
                         </div>
                     </nav>
@@ -63,366 +43,445 @@
             </div>
         </div>
     </header>
-    <!-- Header part end-->
 
-    <!--::banner part start::-->
-    <section class="banner_part">
+    <section class="banner_part hero-banner">
+        <div class="hero-bokeh" aria-hidden="true">
+            <span class="bokeh-dot bokeh-1"></span>
+            <span class="bokeh-dot bokeh-2"></span>
+            <span class="bokeh-dot bokeh-3"></span>
+        </div>
         <div class="container">
             <div class="row align-items-center justify-content-end">
-                <div class="col-lg-5">
-                    <div class="banner_text text-center">
+                <div class="col-12 col-lg-5">
+                    <div class="banner_text text-center reveal revealed">
                         <div class="banner_text_iner">
-                            <h5>Best Photography</h5>
-                            <h1>Creative <span>Studio</span></h1>
-                            <p>Capturing moments from today</p>
-                            <a href="#" class="btn_1">view work</a>
+                            <h5>Wedding Films &amp; Photography</h5>
+                            <h1>Stories Told <span>Beautifully</span></h1>
+                            <p>Timeless visuals for your biggest day — candid, cinematic, and crafted with care.</p>
+                            <div class="hero-cta-group">
+                                <a href="#gallery" class="btn_1">View Our Work</a>
+                                <a href="https://wa.me/919712614321" class="btn_hero-outline" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#stats" class="hero-scroll-hint" aria-label="Scroll to explore">
+            <span class="hero-scroll-line"></span>
+            <span class="hero-scroll-text">Explore</span>
+        </a>
+    </section>
+
+    <section class="stats_strip" id="stats">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-6 col-md-3 reveal">
+                    <div class="stat_item">
+                        <div class="stat_value"><span class="stat_num" data-count="500">0</span><span class="stat_suffix">+</span></div>
+                        <p>Weddings Captured</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 reveal reveal-delay-1">
+                    <div class="stat_item">
+                        <div class="stat_value"><span class="stat_num" data-count="12">0</span><span class="stat_suffix">+</span></div>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 reveal reveal-delay-2">
+                    <div class="stat_item">
+                        <div class="stat_value"><span class="stat_num" data-count="50">0</span><span class="stat_suffix">K+</span></div>
+                        <p>Happy Moments</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 reveal reveal-delay-3">
+                    <div class="stat_item">
+                        <div class="stat_value"><span class="stat_num" data-count="100">0</span><span class="stat_suffix">%</span></div>
+                        <p>Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about_us padding_top">
+        <div class="container">
+            <div class="row align-items-center justify-content-center">
+                <div class="col-lg-8">
+                    <div class="about_us_text text-center reveal">
+                        <h5>About Our Studio</h5>
+                        <h2>Every Frame Carries the Emotion of Your Celebration</h2>
+                        <p>At Shachhabikala Films we blend traditional wedding artistry with modern cinematic storytelling.
+                            From Haldi to reception, we capture authentic moments your family will relive for generations.</p>
+                        <a href="about.html" class="btn_2">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why_us section_padding">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <div class="section_tittle reveal">
+                        <p>Why Choose Us</p>
+                        <h2>Crafted Like India's Finest Wedding Studios</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="why_card">
+                        <div class="why_icon"><i class="ti-video-camera"></i></div>
+                        <h4>Cinematic Films</h4>
+                        <p>Story-driven wedding films with rich colour grading and emotional pacing.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
+                    <div class="why_card">
+                        <div class="why_icon"><i class="ti-timer"></i></div>
+                        <h4>On-Time Delivery</h4>
+                        <p>Albums, edits, and reels delivered on schedule — no endless waiting.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
+                    <div class="why_card">
+                        <div class="why_icon"><i class="ti-heart"></i></div>
+                        <h4>Personal Touch</h4>
+                        <p>We learn your rituals and family so every frame feels truly yours.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
+                    <div class="why_card">
+                        <div class="why_icon"><i class="ti-location-pin"></i></div>
+                        <h4>Pan-India Events</h4>
+                        <p>Destination weddings and multi-day celebrations across Gujarat and beyond.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery_part section_padding" id="gallery">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-5 offset-lg-2">
+                    <div class="section_tittle reveal">
+                        <p>Recent Projects</p>
+                        <h2>Latest Work</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 offset-lg-2 text-center">
+                    <div class="portfolio-filter filters filter-pills reveal reveal-delay-1">
+                        <span class="filter-slider" aria-hidden="true"></span>
+                        <ul>
+                            <li class="active" data-filter="all">All</li>
+                            <li data-filter="1">Wedding</li>
+                            <li data-filter="2">Fashion</li>
+                            <li data-filter="3">Portrait</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-xl-11">
+                    <div class="gallery-grid filtr-container row reveal reveal-delay-2">
+                        <div class="col-lg-4 col-md-4 col-sm-6 filtr-item" data-category="1">
+                            <a href="portfolio_details.html" class="gallery-card">
+                                <div class="gallery-card-img" style="background-image: url('img/gallery/gallery_item_1.png')"></div>
+                                <div class="gallery-card-body"><span>Wedding</span><h4>Bridal Portraits</h4></div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-6 filtr-item" data-category="2">
+                            <a href="portfolio_details.html" class="gallery-card">
+                                <div class="gallery-card-img" style="background-image: url('img/gallery/gallery_item_2.png')"></div>
+                                <div class="gallery-card-body"><span>Fashion</span><h4>Editorial Look</h4></div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-6 filtr-item" data-category="3">
+                            <a href="portfolio_details.html" class="gallery-card">
+                                <div class="gallery-card-img" style="background-image: url('img/gallery/gallery_item_3.png')"></div>
+                                <div class="gallery-card-body"><span>Portrait</span><h4>Couple Session</h4></div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-6 filtr-item" data-category="1">
+                            <a href="portfolio_details.html" class="gallery-card">
+                                <div class="gallery-card-img" style="background-image: url('img/gallery/gallery_item_5.png')"></div>
+                                <div class="gallery-card-body"><span>Wedding</span><h4>Ceremony Moments</h4></div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-6 filtr-item" data-category="2">
+                            <a href="portfolio_details.html" class="gallery-card">
+                                <div class="gallery-card-img" style="background-image: url('img/gallery/gallery_item_6.png')"></div>
+                                <div class="gallery-card-body"><span>Fashion</span><h4>Reception Glam</h4></div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-6 filtr-item" data-category="3">
+                            <a href="portfolio_details.html" class="gallery-card">
+                                <div class="gallery-card-img" style="background-image: url('img/single_offer_img_11.jpg')"></div>
+                                <div class="gallery-card-body"><span>Portrait</span><h4>Family Moments</h4></div>
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!--::banner part start::-->
 
-    <!--::about_us part start::-->
-    <section class="about_us padding_top">
-        <div class="container">
-            <div class="row align-items-center justify-content-center">
-                <div class="col-lg-8">
-                    <div class="about_us_text text-center">
-                        <h5>About our studio</h5>
-                        <h2>The Camera Is An Instrument That Teaches People
-                            how to See without a Camera</h2>
-                        <p>It’s the end of summer the sweltering heat makes human
-                            sweat in the night and makes the plants and trees wilt
-                            even in the moonlit nights. The eastern wind breeze brings
-                            an eerie feeling, that the monsoon clouds are soon coming,
-                            there is a strange silence in the ears, the sky gets darker
-                            and darker, the flash of lightning illuminates the dark skies,
-                            the sound of thunder fills the heart with fear.</p>
-                        <a href="#" class="btn_2">read more</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!--::about_us part end::-->
-
-    <!-- gallery_part part start-->
-    <section class="gallery_part section_padding">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-lg-5 offset-lg-2">
-                    <div class="section_tittle">
-                        <p>recent project</p>
-                        <h2>Check latest work</h2>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-8 offset-lg-2">
-                    <div class="portfolio-filter filters">
-                        <ul>
-                            <li class="active" data-filter="all">All photos</li>
-                            <li data-filter="1"> weeding</li>
-                            <li data-filter="2">fashion</li>
-                            <li data-filter="3">portrait</li>
-                            <li data-filter="4">magazine</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-xl-12">
-                    <div class="gallery_part_item filtr-container">
-                        <a href="portfolio_details.html" class="img-gal filtr-item" data-category="1"
-                            style="background-image: url('img/gallery/gallery_item_1.png')">
-                            <div class="single_gallery_item">
-                                <div class="single_gallery_item_iner">
-                                    <div class="gallery_item_text">
-                                        <p>Fashion photography</p>
-                                        <h4>Smiling beutiful women</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                        <a href="portfolio_details.html" class="img-gal width-1 filtr-item" data-category="2"
-                            style="background-image: url('img/gallery/gallery_item_2.png')">
-                            <div class="single_gallery_item">
-                                <div class="single_gallery_item_iner">
-                                    <div class="gallery_item_text">
-                                        <p>Fashion photography</p>
-                                        <h4>Smiling beutiful women</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                        <a href="portfolio_details.html" class="img-gal width-2 filtr-item" data-category="3"
-                            style="background-image: url('img/gallery/gallery_item_3.png')">
-                            <div class="single_gallery_item">
-                                <div class="single_gallery_item_iner">
-                                    <div class="gallery_item_text">
-                                        <p>Fashion photography</p>
-                                        <h4>Smiling beutiful women</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                        <a href="portfolio_details.html" class="img-gal width-2 filtr-item" data-category="4"
-                            style="background-image: url('img/gallery/gallery_item_4.png')">
-                            <div class="single_gallery_item">
-                                <div class="single_gallery_item_iner">
-                                    <div class="gallery_item_text">
-                                        <p>Fashion photography</p>
-                                        <h4>Smiling beutiful women</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                        <a href="portfolio_details.html" class="img-gal width-1 filtr-item" data-category="1"
-                            style="background-image: url('img/gallery/gallery_item_5.png')">
-                            <div class="single_gallery_item">
-                                <div class="single_gallery_item_iner">
-                                    <div class="gallery_item_text">
-                                        <p>Fashion photography</p>
-                                        <h4>Smiling beutiful women</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                        <a href="portfolio_details.html" class="img-gal filtr-item" data-category="2"
-                            style="background-image: url('img/gallery/gallery_item_6.png')">
-                            <div class="single_gallery_item">
-                                <div class="single_gallery_item_iner">
-                                    <div class="gallery_item_text">
-                                        <p>Fashion photography</p>
-                                        <h4>Smiling beutiful women</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- gallery_part part end-->
-
-    <!--::our_service part start::-->
-    <section class="our_service padding_bottom">
+    <section class="our_service padding_bottom" id="services">
         <div class="container">
             <div class="row">
                 <div class="col-lg-6">
-                    <div class="section_tittle">
-                        <p>our service</p>
-                        <h2>what we offer</h2>
+                    <div class="section_tittle reveal">
+                        <p>Our Services</p>
+                        <h2>What We Offer</h2>
                     </div>
                 </div>
-            </div> <!-- Reusable Service Block -->
-            <div class="service_block d-flex align-items-center">
+            </div>
+            <div class="service_block d-flex align-items-center reveal">
                 <div class="service_text">
                     <h4>Wedding Photography</h4>
-                    <p> World the end of summer the sweltering heat makes human sweat in the night and man plants and trees
-                        wilt even </p> <a href="#" class="btn_1">Read More</a>
+                    <p>Full-day coverage with artistic compositions, family portraits, and candid emotions throughout your wedding.</p>
+                    <a href="services.html" class="btn_1">Read More</a>
                 </div>
-                <div class="service_img"> <img src="img/single_offer_img_11.jpg" alt="Wedding Photography"> </div>
+                <div class="service_img">
+                    <img src="img/single_offer_img_11.jpg" alt="Wedding Photography">
+                </div>
             </div>
-            <div class="service_block d-flex align-items-center flex-row-reverse">
+            <div class="service_block d-flex align-items-center flex-row-reverse reveal">
                 <div class="service_text">
                     <h4>Reception</h4>
-                    <p> Elegant and candid photography of your reception ceremony capturing every detail and moment. </p> <a
-                        href="#" class="btn_1">Read More</a>
+                    <p>Elegant coverage of your reception — décor, performances, and every celebration on the dance floor.</p>
+                    <a href="services.html" class="btn_1">Read More</a>
                 </div>
-                <div class="service_img"> <img src="img/single_offer_img_2.jpg" alt="Reception"> </div>
+                <div class="service_img">
+                    <img src="img/single_offer_img_2.jpg" alt="Reception">
+                </div>
             </div>
-            <div class="service_block d-flex align-items-center">
+            <div class="service_block d-flex align-items-center reveal">
                 <div class="service_text">
                     <h4>Haldi Ceremony</h4>
-                    <p> Capturing candid moments, vibrant colors, and emotions during traditional Haldi ceremonies. </p> <a
-                        href="#" class="btn_1">Read More</a>
+                    <p>Vibrant colors, laughter, and tradition — we capture the energy and warmth of your Haldi rituals.</p>
+                    <a href="services.html" class="btn_1">Read More</a>
                 </div>
-                <div class="service_img"> <img src="img/single_offer_img_3.png" alt="Haldi Ceremony"> </div>
+                <div class="service_img">
+                    <img src="img/single_offer_img_3.png" alt="Haldi Ceremony">
+                </div>
             </div>
-            <div class="service_block d-flex align-items-center">
-                <div class="service_img"> <img src="img/single_offer_img_5.jpg" alt="Pre Wedding Shoot"> </div>
+            <div class="service_block d-flex align-items-center reveal">
+                <div class="service_img">
+                    <img src="img/single_offer_img_5.jpg" alt="Pre Wedding Shoot">
+                </div>
                 <div class="service_text">
-                    <h4>Pre Wedding Shoot</h4>
-                    <p> Beautifully capturing the chemistry and emotions of couples before their big day in stunning locations. </p>
-                    <a href="#" class="btn_1">Read More</a>
+                    <h4>Pre-Wedding Shoot</h4>
+                    <p>Stunning locations and natural chemistry — cinematic frames of your love story before the big day.</p>
+                    <a href="services.html" class="btn_1">Read More</a>
                 </div>
             </div>
         </div>
     </section>
-    <!--::our_service part end::-->
 
-    <!--::review_part part start::-->
-    <section class="review_part">
+    <section class="review_part section_padding">
         <div class="container">
             <div class="row align-items-center justify-content-between">
-                <div class="col-md-5">
-                    <div class="review_img">
-                        <img src="img/review_bg.png" alt="">
+                <div class="col-lg-5 col-md-6 reveal">
+                    <div class="review_img_frame">
+                        <img src="img/banner_bg.png" alt="Shachhabikala Films wedding photography">
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-5">
-  <div class="review_part_text">
-    <h2>With Hard Work, Best Efficiency & Timely Delivery</h2>
-    <p>
-      We work hard and deliver photos on time. We value customer relationships with quick responses anytime. 
-      Our goal is to create the most popular and unique brand with high-quality photography and exceptional service.
-    </p>
-    <h3>Sunny Patel, <span>Co-Founder of Shachhabikala</span></h3>
-  </div>
-</div>
+                <div class="col-lg-6 col-md-6 reveal reveal-delay-1">
+                    <div class="review_part_text">
+                        <h2>Hard Work, Best Efficiency &amp; Timely Delivery</h2>
+                        <p>We work diligently and deliver on schedule. Quick responses, lasting relationships, and a brand built on
+                            high-quality photography and exceptional service.</p>
+                        <h3>Sunny Patel <span>Co-Founder, Shachhabikala Films</span></h3>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-    <!--::review_part part end::-->
 
-    <!--::pricing part start::-->
-<section class="pricing_part section_padding home_page_pricing">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-6">
-        <div class="section_tittle">
-          <h2>Our Plans</h2>
+    <section class="testimonials_part section_padding">
+        <div class="container">
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-7 text-center">
+                    <div class="section_tittle reveal">
+                        <p>Client Love</p>
+                        <h2>What Couples Say</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 reveal">
+                    <blockquote class="testimonial_card">
+                        <div class="testimonial_stars">★★★★★</div>
+                        <p>"Every ritual was captured with so much warmth. The reels went viral in our family group!"</p>
+                        <footer>— Priya &amp; Rahul, Ahmedabad</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-1">
+                    <blockquote class="testimonial_card testimonial_featured">
+                        <div class="testimonial_stars">★★★★★</div>
+                        <p>"Professional, punctual, and artistic. Our album still makes us emotional every time we open it."</p>
+                        <footer>— Nisha &amp; Karan, Surat</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4 reveal reveal-delay-2">
+                    <blockquote class="testimonial_card">
+                        <div class="testimonial_stars">★★★★★</div>
+                        <p>"From Haldi to reception — candid shots we never even noticed happening. Highly recommend."</p>
+                        <footer>— Meera &amp; Jay, Vadodara</footer>
+                    </blockquote>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
+    </section>
 
-    <div class="row justify-content-center">
-      <!-- BASIC PLAN -->
-      <div class="col-lg-4 col-sm-6">
-        <div class="single_pricing_part">
-          <div class="pricing_tittle">
-            <img src="img/icon/feature_icon_1.svg" alt="">
-            <p>Basic</p>
-          </div>
-          <div class="pricing_content">
-            <ul>
-              <li>Kankotri Writing</li>
-              <li>Traditional Photographer – Bride Side</li>
-              <li>Traditional Photographer – Groom Side</li>
-              <li>Traditional Videographer – Client Side (who booked)</li>
-              <li>50 Edited Images (Selected by Client)</li>
-              <li>HD Video (1–2 Hours All Event)</li>
-              <li>2 Reels</li>
-              <li></li>
-            </ul>
-            <a href="#" class="btn_2">Book Now</a>
-          </div>
+    <section class="pricing_part section_padding home_page_pricing" id="plans">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="section_tittle reveal">
+                        <p>Packages</p>
+                        <h2>Our Plans</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-sm-6 reveal">
+                    <div class="single_pricing_part">
+                        <div class="pricing_tittle">
+                            <img src="img/icon/feature_icon_1.svg" alt="">
+                            <p>Basic</p>
+                        </div>
+                        <div class="pricing_content">
+                            <ul>
+                                <li>Kankotri Writing</li>
+                                <li>Traditional Photographer – Bride Side</li>
+                                <li>Traditional Photographer – Groom Side</li>
+                                <li>Traditional Videographer – Client Side</li>
+                                <li>50 Edited Images (Client Selected)</li>
+                                <li>HD Video (1–2 Hours, All Events)</li>
+                                <li>2 Reels</li>
+                            </ul>
+                            <a href="#contact" class="btn_2">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 reveal reveal-delay-1">
+                    <div class="single_pricing_part pricing_featured">
+                        <span class="pricing_badge">Most Popular</span>
+                        <div class="pricing_tittle">
+                            <img src="img/icon/feature_icon_2.svg" alt="">
+                            <p>Standard</p>
+                        </div>
+                        <div class="pricing_content">
+                            <ul>
+                                <li>Kankotri Writing</li>
+                                <li>Traditional Photographer – Bride Side</li>
+                                <li>Traditional Photographer – Groom Side</li>
+                                <li>Traditional Videographer – Client Side</li>
+                                <li>100 Edited Images (Client Selected)</li>
+                                <li>HD Video (1–2 Hours, All Events)</li>
+                                <li>4 Reels</li>
+                            </ul>
+                            <a href="#contact" class="btn_2">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 reveal reveal-delay-2">
+                    <div class="single_pricing_part">
+                        <div class="pricing_tittle">
+                            <img src="img/icon/feature_icon_3.svg" alt="">
+                            <p>Premium</p>
+                        </div>
+                        <div class="pricing_content">
+                            <ul>
+                                <li>Kankotri Writing</li>
+                                <li>Traditional Photographer – Bride Side</li>
+                                <li>Traditional Photographer – Groom Side</li>
+                                <li>Traditional Videographer – Client Side</li>
+                                <li>150 Edited Images (Client Selected)</li>
+                                <li>HD Video (1–2 Hours, All Events)</li>
+                                <li>6 Reels</li>
+                            </ul>
+                            <a href="#contact" class="btn_2">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
 
-      <!-- STANDARD PLAN -->
-      <div class="col-lg-4 col-sm-6">
-        <div class="single_pricing_part">
-          <div class="pricing_tittle">
-            <img src="img/icon/feature_icon_2.svg" alt="">
-            <p>Standard</p>
-          </div>
-          <div class="pricing_content">
-            <ul>
-              <li>Kankotri Writing</li>
-              <li>Traditional Photographer – Bride Side</li>
-              <li>Traditional Photographer – Groom Side</li>
-              <li>Traditional Videographer – Client Side (who booked)</li>
-              <li>100 Edited Images (Selected by Client)</li>
-              <li>HD Video (1–2 Hours All Event)</li>
-              <li>4 Reels</li>
-              <li></li>
-            </ul>
-            <a href="#" class="btn_2">Book Now</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- PREMIUM PLAN -->
-      <div class="col-lg-4 col-sm-6">
-        <div class="single_pricing_part">
-          <div class="pricing_tittle">
-            <img src="img/icon/feature_icon_3.svg" alt="">
-            <p>Premium</p>
-          </div>
-          <div class="pricing_content">
-            <ul>
-              <li>Kankotri Writing</li>
-              <li>Traditional Photographer – Bride Side</li>
-              <li>Traditional Photographer – Groom Side</li>
-              <li>Traditional Videographer – Client Side (who booked)</li>
-              <li>150 Edited Images (Selected by Client)</li>
-              <li>HD Video (1–2 Hours All Event)</li>
-              <li>6 Reels</li>
-             </ul>
-            <a href="#" class="btn_2">Book Now</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-    <!--::pricing part end::-->
-
-    <!--::footer_part start::-->
-        <footer class="footer-area" id="contact">
+    <footer class="footer-area" id="contact">
         <div class="container">
             <div class="row justify-content-between">
                 <div class="col-sm-6 col-md-6 col-lg-3">
                     <div class="single-footer-widget">
                         <h4>Our Services</h4>
-                            <ul>
-                                <li><a href="#">Wedding Films</a></li>
-                                <li><a href="#">Event Coverage</a></li>
-                                <li><a href="#">Editing & Post-Production</a></li>
-                                <li><a href="#">Birthday Photography</a></li>
-                                <li><a href="#">Pre-Wedding Shoots</a></li>
-                                <li><a href="#">Corporate/Brand Shoots</a></li>
-                                <li><a href="#">Product Photography</a></li>
-                                <li><a href="#">Portrait & Family Sessions</a></li>
-                            </ul>
+                        <ul>
+                            <li><a href="services.html">Wedding Films</a></li>
+                            <li><a href="services.html">Event Coverage</a></li>
+                            <li><a href="services.html">Editing &amp; Post-Production</a></li>
+                            <li><a href="services.html">Birthday Photography</a></li>
+                            <li><a href="services.html">Pre-Wedding Shoots</a></li>
+                            <li><a href="services.html">Corporate Shoots</a></li>
+                        </ul>
                     </div>
                 </div>
                 <div class="col-sm-6 col-md-6 col-lg-3">
                     <div class="single-footer-widget footer_icon">
                         <h4>Contact Info</h4>
                         <p class="footer-address">
-                            <a href="https://www.google.com/maps/dir/?api=1&destination=Nr.+Iskon+Cross+Road,+Ahmedabad+-+380054"
+                            <a href="https://www.google.com/maps/search/?api=1&query=Nr.+Iskon+Cross+Road,+Ahmedabad+-+380054"
                                 target="_blank" rel="noopener noreferrer">
-                                <i class="ti-location-pin" style="margin-right:6px;"></i>
+                                <i class="ti-location-pin"></i>
                                 Nr. Iskon Cross Road, Ahmedabad - 380054
                             </a>
                         </p>
                         <ul>
+                            <li><a href="tel:+919712614321"><i class="ti-mobile"></i> +91 97126 14321</a></li>
                             <li>
-                                <a href="tel:+919712614321">
-                                    <i class="ti-mobile"></i> +91 97126 14321
-                                </a>
-                            </li>
-                
-                            <li>
-                                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info.shachhabikala@gmail.com" target="_blank"
-                                    rel="noopener noreferrer">
+                                <a href="mailto:info.shachhabikala@gmail.com">
                                     <i class="ti-email"></i> info.shachhabikala@gmail.com
                                 </a>
                             </li>
-                            <li><a href="https://wa.me/919712614321" style="color: #25d366; text-decoration: none; font-weight: bold;">
-                                    <i class="fab fa-whatsapp"></i>Chat on WhatsApp</a>
+                            <li>
+                                <a href="https://wa.me/919712614321" class="whatsapp-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                                </a>
                             </li>
                         </ul>
                     </div>
                 </div>
                 <div class="col-sm-6 col-md-6 col-lg-3">
                     <div class="single-footer-widget footer_2">
-                        <h4>Follor us on : </h4>
-                        <p>Stay updated with our latest trends see heaven so said place fruit.
-                        </p>
-                        <div class="social_icon">
-                            <a href="https://www.facebook.com/shachhabikalafilms"><i class="ti-facebook"></i></a>
-                            <a href="https://wa.me/919712614321" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"
-                                    style="font-size: larger;"></i></a>
-                            <a href="https://www.instagram.com/sha_chhabikala_wedding/"><i class="ti-instagram"></i></a>
+                        <h4>Follow Us</h4>
+                        <p>See our latest weddings, reels, and behind-the-scenes on social media.</p>
+                        <div class="social_icon social_icon-boxes">
+                            <a href="https://www.facebook.com/shachhabikalafilms" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ti-facebook"></i></a>
+                            <a href="https://www.instagram.com/sha_chhabikala_wedding/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ti-instagram"></i></a>
+                            <a href="https://wa.me/919712614321" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-wa"><i class="fab fa-whatsapp"></i></a>
                         </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-3">
+                    <div class="single-footer-widget">
+                        <h4>Get In Touch</h4>
+                        <p>Share your details and we will get back to you shortly.</p>
+                        <form action="contact_process.php" method="post" class="footer-form">
+                            <input type="text" name="name" class="form-control" placeholder="Your name" required>
+                            <input type="email" name="email" class="form-control" placeholder="Your email" required>
+                            <div class="d-flex phone-row">
+                                <input type="text" class="form-control country-code" value="+91" disabled aria-label="Country code">
+                                <input type="text" name="number" class="form-control phone-number" placeholder="Mobile number" required>
+                            </div>
+                            <input type="text" name="event" class="form-control" placeholder="Event (e.g. Wedding)" required>
+                            <button type="submit">Send Inquiry</button>
+                        </form>
                     </div>
                 </div>
             </div>
@@ -431,43 +490,28 @@
             <div class="row justify-content-center">
                 <div class="col-lg-12">
                     <div class="copyright_part_text text-center">
-                        <p class="footer-text m-0"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                            Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved by <a href="https://colorlib.com" target="_blank">shachhabikalafilms</a>
-                            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+                        <p class="footer-text m-0">
+                            &copy; <span id="year"></span> Shachhabikala Films. All rights reserved.
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
-    <!--::footer_part end::-->
 
-    <!-- jquery plugins here-->
     <script src="js/jquery-1.12.1.min.js"></script>
-    <!-- popper js -->
     <script src="js/popper.min.js"></script>
-    <!-- bootstrap js -->
     <script src="js/bootstrap.min.js"></script>
-    <!-- easing js -->
-    <script src="js/jquery.magnific-popup.js"></script>
-    <!-- swiper js -->
-    <script src="js/swiper.min.js"></script>
-    <!-- swiper js -->
-    <script src="js/jquery.filterizr.min.js"></script>
-    <!-- particles js -->
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.nice-select.min.js"></script>
-    <!-- slick js -->
-    <script src="js/slick.min.js"></script>
-    <script src="js/swiper.min.js"></script>
-    <script src="js/jquery.counterup.min.js"></script>
-    <script src="js/waypoints.min.js"></script>
-    <script src="js/contact.js"></script>
-    <script src="js/jquery.ajaxchimp.min.js"></script>
-    <script src="js/jquery.form.js"></script>
-    <script src="js/jquery.validate.min.js"></script>
-    <script src="js/mail-script.js"></script>
-    <!-- custom js -->
+    <a href="https://wa.me/919712614321" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="ti-arrow-up"></i>
+    </button>
+
     <script src="js/custom.js"></script>
+    <script src="js/contact-form.js"></script>
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 
 </html>
